@@ -30,5 +30,9 @@ public class MovieController {
         return movieService.list(genre);
     }
 
-    
+    //  GET /api/movies/{id}/showtimes
+    @GetMapping("/{id}/showtimes")
+    public List<ShowtimeResponse> getShowtimes(@PathVariable Long id) {
+        return movieService.getShowtimes(id);
+    }
 }
